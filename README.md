@@ -1,6 +1,6 @@
 # 📊​ Push Swap
 
-![42_pushswap](https://github.com/user-attachments/assets/d207d4b5-af7a-41f8-80a9-13b5c1c907c5)
+![Demo](assets/demo.gif)
 
 ## Overview
 Push Swap is a project by 42 School, whose goal is to develop a program capable of sorting a stack of integers in a minimum number of moves, using a limited set of operations.
